@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.view.AddPlaylistController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <spacing>15</spacing>
+
+    <Label text="Добавить/редактировать плейлист" styleClass="header-label"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Название плейлиста:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtName" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Владелец (имя пользователя):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtOwner" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Сохранить" onAction="#savePlaylist" styleClass="action-button"/>
+        <Button text="Отмена" onAction="#cancel" styleClass="action-button"/>
+    </HBox>
+</VBox>

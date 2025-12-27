@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.view.AddSongController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <spacing>10</spacing>
+
+    <Label text="Добавить/редактировать песню" styleClass="header-label"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Название:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtTitle" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Исполнитель:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtArtist" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Альбом:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtAlbum" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Жанр:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbGenre" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Длительность (сек):" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtDuration" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Рейтинг:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <HBox spacing="10" GridPane.rowIndex="5" GridPane.columnIndex="1">
+            <Slider fx:id="sliderRating" min="1" max="5" value="3" />
+            <Label fx:id="lblRatingValue" text="3"/>
+        </HBox>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="btnSave" text="Сохранить" styleClass="action-button"/>
+        <Button fx:id="btnCancel" text="Отмена" styleClass="action-button"/>
+    </HBox>
+</VBox>

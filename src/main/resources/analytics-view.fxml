@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.view.AnalyticsController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <spacing>15</spacing>
+
+    <Label text="Аналитика медиатеки " styleClass="header-label"/>
+
+    <TextArea fx:id="txtReport" prefHeight="400" wrapText="true" editable="false"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="btnRunClustering" text="Запустить кластеризацию" styleClass="action-button"/>
+        <Button fx:id="btnBack" text="Назад в меню" styleClass="action-button"/>
+    </HBox>
+
+    <Label fx:id="lblStatus" styleClass="status-label"/>
+</VBox>

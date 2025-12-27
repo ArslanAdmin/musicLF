@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.view.MainController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <spacing>10</spacing>
+
+    <Label text="Система управления медиатекой музыкального плеера" styleClass="header-label"/>
+    <Label fx:id="lblStatus" styleClass="status-label"/>
+
+    <VBox spacing="10" styleClass="menu-box">
+        <Button fx:id="btnManageSongs" text="Управление песнями" styleClass="menu-button"/>
+        <Button fx:id="btnManagePlaylists" text="Управление плейлистами" styleClass="menu-button"/>
+        <Button fx:id="btnAnalytics" text="Аналитика" styleClass="menu-button"/>
+        <Button fx:id="btnExit" text="Выход" styleClass="menu-button"/>
+    </VBox>
+</VBox>

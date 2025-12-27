@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.view.SongController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <spacing>10</spacing>
+
+    <HBox spacing="10">
+        <Label text="Поиск:"/>
+        <TextField fx:id="txtSearch" promptText="Введите название песни..."/>
+        <Label text="Жанр:"/>
+        <ComboBox fx:id="cmbGenreFilter" promptText="Все жанры"/>
+        <Button fx:id="btnAddSong" text="Добавить песню" styleClass="action-button"/>
+        <Button fx:id="btnEditSong" text="Редактировать" styleClass="action-button"/>
+        <Button fx:id="btnDeleteSong" text="Удалить" styleClass="action-button"/>
+        <Button fx:id="btnBack" text="Назад в меню" styleClass="action-button"/>
+    </HBox>
+
+    <TableView fx:id="songTableView" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="100"/>
+            <TableColumn fx:id="colTitle" text="Название" prefWidth="200"/>
+            <TableColumn fx:id="colArtist" text="Исполнитель" prefWidth="150"/>
+            <TableColumn fx:id="colAlbum" text="Альбом" prefWidth="150"/>
+            <TableColumn fx:id="colGenre" text="Жанр" prefWidth="100"/>
+            <TableColumn fx:id="colDuration" text="Длительность (сек)" prefWidth="100"/>
+            <TableColumn fx:id="colRating" text="Рейтинг" prefWidth="70"/>
+        </columns>
+    </TableView>
+
+    <Label fx:id="lblStatus" styleClass="status-label"/>
+</VBox>
